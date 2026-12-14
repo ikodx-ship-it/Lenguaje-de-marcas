@@ -1,0 +1,104 @@
+.destacada {
+  background: #fff4b8;
+  border: 2px solid #795b00;
+}
+
+button { cursor: pointer; }
+button:focus-visible {
+  outline: 3px solid #1b6d57;
+}
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #243329;
+  background: #f4f7f3;
+  }
+
+* {
+  box-sizing: border-box;
+  }
+
+body {
+  margin: 0;
+  }
+
+main {
+  max-width: 860px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  }
+
+h1, h2 {
+  line-height: 1.2;
+  }
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+  }
+
+input, select, button {
+  font: inherit;
+  padding: .7rem;
+  border: 1px solid #55725d;
+  border-radius: .4rem;
+  }
+
+input, select {
+  max-width: 100%;
+  }
+
+button {
+  cursor: pointer;
+  margin: .35rem .25rem .35rem 0;
+  background: #e5efd8;
+  color: #243329;
+  }
+button:disabled {
+  opacity: .55;
+  cursor: default;
+  }
+
+button:hover:not(:disabled) {
+  background: #d3e5be;
+  }
+
+:focus-visible {
+  outline: 3px solid #235eaa;
+  outline-offset: 3px;
+  }
+
+article {
+  border: 1px solid #8da58c;
+  border-radius: .6rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  }
+
+.destacada {
+  background: #fff4bd;
+  border: 2px solid #795b00;
+  }
+
+.error {
+  color: #9c2020;
+  font-weight: bold;
+  }
+
+[aria-invalid="true"] {
+  border: 2px solid #9c2020;
+  }
+
+[hidden] {
+  display: none !important;
+  }
+
+li {
+  margin-block: .6rem;
+  }
+
+li button {
+  margin-left: 1rem;
+  }
